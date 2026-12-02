@@ -1,20 +1,14 @@
-# Hey, I'm Aditya 👋
+### hey, i'm aditya
 
-Student from Bengaluru, India. I'm into physics, maths, quantum computing and code, and I learn best by building things.
+student in bengaluru. i like physics, maths and building things that probably didn't need to exist.
 
-- 🔨 Building **Nope**, an Android app (Kotlin + Jetpack Compose) that caps how many Reels and Shorts you can watch
-- 🧠 Learning Python for quantum computing (Qiskit, NumPy)
-- 🚀 Long game: research, then start my own company
-- ⚽ Off screen: football, piano and video editing
+currently building **nope**, an android app that stops me from watching too many reels.
 
-### Things I've built
-- **AutoMV**: auto-edits music videos to the beat (Python, librosa, FastAPI)
-- **HandPilot**: control your cursor with hand gestures through a webcam
-- **Legacies**: a browser game you play with your hands (MediaPipe Hands)
-- **FitBro**: fitness app with AI calorie tracking (React Native, Expo)
-- **Quant trading bot**: strategy experiments on NSE stocks
+**stuff i've made**
+- **automv**: edits music videos to the beat
+- **handpilot**: move your cursor with your hand
+- **legacies**: a browser game you play with hand gestures
+- **fitbro**: calorie tracking with ai
+- a trading bot that mostly taught me things
 
-Repos coming soon.
-
-### Tech I use
-Python · Kotlin · JavaScript/TypeScript · React · React Native
+usually in python, kotlin or react. repos soon. probably.
