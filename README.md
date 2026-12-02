@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey, I'm Aditya 👋
 
-<!--
-**xeromorphic/xeromorphic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student from Bengaluru, India. I'm into physics, maths, quantum computing and code, and I learn best by building things.
 
-Here are some ideas to get you started:
+- 🔨 Building **Nope**, an Android app (Kotlin + Jetpack Compose) that caps how many Reels and Shorts you can watch
+- 🧠 Learning Python for quantum computing (Qiskit, NumPy)
+- 🚀 Long game: research, then start my own company
+- ⚽ Off screen: football, piano and video editing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I've built
+- **AutoMV**: auto-edits music videos to the beat (Python, librosa, FastAPI)
+- **HandPilot**: control your cursor with hand gestures through a webcam
+- **Legacies**: a browser game you play with your hands (MediaPipe Hands)
+- **FitBro**: fitness app with AI calorie tracking (React Native, Expo)
+- **Quant trading bot**: strategy experiments on NSE stocks
+
+Repos coming soon.
+
+### Tech I use
+Python · Kotlin · JavaScript/TypeScript · React · React Native
